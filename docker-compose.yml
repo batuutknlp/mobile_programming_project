@@ -1,0 +1,10 @@
+services:
+  foodroute:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+    image: foodroute-web:latest
+    container_name: foodroute-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
