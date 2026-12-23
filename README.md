@@ -23,3 +23,6 @@ This university project focuses on the search experience and interface design. D
 
 * 🎨 **Figma Project Link:**
 https://www.figma.com/design/3lFhLfhVABFA6w2YGV6NYB/mobilprogramlama?node-id=1-2&t=7du4AJk4Z7d8oAfr-1
+
+*  **Presentation Link:**
+https://drive.google.com/drive/folders/1kwsakPcyzSS6wWNIfwqhwaUuqI21QOlF?usp=sharing
